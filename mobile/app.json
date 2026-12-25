@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "PrimeCut Reserve",
+    "slug": "primecut-reserve",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1C1917"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.primecutreserve.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Used only when you choose to auto-fill your delivery address on checkout."
+      }
+    },
+    "android": {
+      "package": "com.primecutreserve.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "color": "#7F1D2D"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "PrimeCut Reserve uses your location only when you tap to auto-fill a delivery address."
+        }
+      ],
+      "expo-asset"
+    ],
+    "extra": {
+      "apiBaseUrl": "http://10.0.2.2:8000"
+    }
+  }
+}
